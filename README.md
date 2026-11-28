@@ -1,7 +1,7 @@
 # JamLoom
 
 [![Community Edition: Free](https://img.shields.io/badge/Community_Edition-Free-16a34a?style=for-the-badge)](https://hannes-software.com/jamloom/download/)
-[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/jamloom/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/jamloom/)
+[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/jamloom/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/jamloom/download/) [![macOS](https://img.shields.io/badge/macOS-Desktop-64748b?style=flat-square&logo=apple)](https://hannes-software.com/jamloom/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/jamloom/)
 
 > Turn a chord progression into a band you can practice with.
 
@@ -9,34 +9,27 @@ Free Community Edition: editable chord charts, bass and drum accompaniment, guit
 
 Build an editable song from a progression. Hear bass, drums and guitar follow the changes, then loop a section or adjust the mix to make space for your instrument.
 
-**JamLoom Community Edition is free to download and use.** Use the core workflow locally and decide from real output.
+**JamLoom Community Edition is free to download and use.** Full 648-session transposable practice library, chord chart editing, bass/drums/guitar playback, section looping, and MIDI, WAV, and PDF export free forever.
 
 [Download Community Edition](https://hannes-software.com/jamloom/download/) · [Product guide](https://hannes-software.com/jamloom/) · [Help](https://hannes-software.com/jamloom/help/) · [Report a bug](https://github.com/hannes-wan/jamloom-official/issues/new?template=bug_report.yml)
 
-<!-- HANNES_STUDIO_HERO_START -->
-### Hear & See It Live — Zero Subscription, 100% Offline
-
-**Type 4 chords and get an instant offline practice band — mute any stem, shift keys, and export WAV/MIDI.**
-
-[![Watch Interactive Audio A/B Demo](https://img.shields.io/badge/▶_Hear_Live_Audio_A%2FB-Watch_Walkthrough-2563eb?style=for-the-badge)](https://hannes-software.com/watch/jamloom/?utm_source=github&utm_medium=readme&utm_campaign=jamloom-hero) [![YouTube Short](https://img.shields.io/badge/YouTube-10s_Ear_Test-dc2626?style=for-the-badge&logo=youtube)](https://hannes-software.com/watch/jamloom/)
-
-[![jamloom desktop workbench](https://hannes-software.com/assets/jamloom/screenshots/two-section-backing-chart-01.webp)](https://hannes-software.com/watch/jamloom/?utm_source=github&utm_medium=readme&utm_campaign=jamloom-hero)
-<!-- HANNES_STUDIO_HERO_END -->
-
-## Download JamLoom 0.1.2
+## Download JamLoom 0.1.4
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [jamloom-0.1.2-linux-x64.AppImage](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.2/jamloom-0.1.2-linux-x64.AppImage) | Portable Linux desktop package |
-| Linux x64 (DEB) | [jamloom-0.1.2-linux-x64.deb](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.2/jamloom-0.1.2-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
-| Linux x64 (RPM) | [jamloom-0.1.2-linux-x64.rpm](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.2/jamloom-0.1.2-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
-| Windows x64 | [jamloom-0.1.2-windows-x64-setup.exe](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.2/jamloom-0.1.2-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [jamloom-0.1.4-linux-x64.AppImage](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.4/jamloom-0.1.4-linux-x64.AppImage) | Portable Linux desktop package |
+| Linux x64 (DEB) | [jamloom-0.1.4-linux-x64.deb](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.4/jamloom-0.1.4-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
+| Linux x64 (RPM) | [jamloom-0.1.4-linux-x64.rpm](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.4/jamloom-0.1.4-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
+| macOS universal | [jamloom-0.1.4-macos-universal.dmg](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.4/jamloom-0.1.4-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [jamloom-0.1.4-windows-x64-setup.exe](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.4/jamloom-0.1.4-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/jamloom/download/).
 
 ## System requirements
 
+- **Windows:** Windows 10 or Windows 11 on x64.
 - **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE (AppImage, DEB, and RPM packages).
+- **macOS:** a current 64-bit macOS release.
 - **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
 ## Why JamLoom exists
@@ -96,6 +89,9 @@ Loop the bars around a chord change or section handoff. Leave room to hear the l
 
 ## Community Edition is genuinely useful
 
+- 648 transposable practice sessions
+- Editable chord charts & band mixer
+- MIDI, WAV & PDF chart export
 
 Optional licensed workflows are available for people who need the expanded feature set. Licensing details belong on the website; the Community Edition remains the free way to evaluate and use the core product.
 
