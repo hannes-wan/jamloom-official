@@ -129,6 +129,7 @@ JamLoom is a desktop workflow. Your working files stay on the machine unless you
 - [Generate and Practice With Your First Backing Track](https://hannes-software.com/jamloom/help/make-a-practice-backing-track/)
 - [Export a backing arrangement as MIDI, WAV or a chord chart PDF](https://hannes-software.com/jamloom/help/share-a-backing-arrangement/)
 - [Transpose a chord chart for practice in another key](https://hannes-software.com/jamloom/help/transpose-a-chord-chart/)
+- [Inspect a MIDI export before importing it into a DAW](docs/inspect-midi-export.md)
 
 ## Frequently asked questions
 

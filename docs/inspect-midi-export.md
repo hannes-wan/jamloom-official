@@ -1,0 +1,56 @@
+# Inspect a JamLoom MIDI export before importing it into a DAW
+
+If an imported kit plays piano notes, check the MIDI channel and the instrument assigned by the DAW before changing the arrangement. The public JamLoom 0.1.6 example also lets you check the tempo, bar positions and separate guitar strings without installing JamLoom.
+
+Use the [JamLoom 0.1.6 sample index](https://hannes-software.com/watch/jamloom/) to find the editable MIDI, reference mixes and chord chart. Download the [MIDI file](https://hannes-software.com/assets/jamloom/demos/0.1.6/rock-practice-arrangement.mid) as `rock-practice-arrangement.mid`.
+
+## Read the track layout and timing
+
+Install `mido` into a Python virtual environment with `python -m pip install mido==1.3.3`. Save the following as `inspect_midi.py` and run `python inspect_midi.py rock-practice-arrangement.mid`.
+
+```python
+from collections import Counter
+from sys import argv
+
+from mido import MidiFile, tempo2bpm
+
+midi = MidiFile(argv[1])
+print(f"Type {midi.type}, {midi.ticks_per_beat} ticks/quarter, {len(midi.tracks)} tracks")
+
+for track in midi.tracks:
+    tick = 0
+    note_ons = Counter()
+    for message in track:
+        tick += message.time
+        if message.type == "set_tempo":
+            print(f"  tick {tick}: {tempo2bpm(message.tempo):.2f} BPM")
+        elif message.type == "time_signature":
+            print(f"  tick {tick}: {message.numerator}/{message.denominator}")
+        elif message.type == "marker" or (
+            message.type == "text" and message.text.startswith("CHORD | ")
+        ):
+            print(f"  tick {tick}: {message.text}")
+        elif message.type == "note_on" and message.velocity:
+            note_ons[message.channel + 1] += 1
+    notes = ", ".join(f"ch {channel}: {count}" for channel, count in sorted(note_ons.items()))
+    print(f"{track.name or '(unnamed)'}: {notes or 'no note-ons'}; end tick {tick}")
+```
+
+The file is Type 1 with 960 ticks per quarter note and ten tracks. The conductor track sets 112 BPM and 4/4 at tick zero. The chord track places Am, F, C and G at ticks 0, 3840, 7680 and 11520. Its section-end marker at tick 15360 gives a four-bar loop boundary.
+
+| Part | MIDI channel shown in a DAW | Note starts |
+| --- | --- | --- |
+| Bass | 1 | 24 |
+| Drums | 10 | 53 |
+| Guitar strings 6 through 2 | 2 through 6 respectively | 6, 6, 14, 6, 20 |
+| Guitar string 1 | No note starts | 0 |
+
+Mido counts channels from zero, so the script adds one for the usual DAW display. The conductor and chord tracks contain timing and text events. Keep them if your import supports them. The guitar track for string 1 is present but silent in this arrangement.
+
+## Check the DAW import
+
+1. Import all tracks and allow the DAW to read the file tempo. The first chord starts at the first bar, and each chord change lands one bar apart.
+2. Assign a General MIDI-compatible kit to the Drums track or map its pitches to your drum instrument. MIDI carries note and timing data, so the chosen instrument determines the sound. Solo the drum track to catch mapping errors before you edit pitches.
+3. Keep the guitar tracks separate if you want to edit individual strings. Place the loop end at the MIDI section-end marker. This four-bar MIDI spans about 8.571 seconds at its encoded tempo. The public backing mix and isolated drum MP3s run about 31.571 and 23.571 seconds respectively, so their file ends give different loop lengths.
+
+JamLoom Community Edition includes MIDI and WAV export. A licensed edition is required to save and reopen portable JamLoom project files. This example only reads the exported `.mid` file.
