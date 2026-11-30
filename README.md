@@ -26,7 +26,7 @@ Checksums, installation notes, and the complete platform matrix live on the [off
 ## System requirements
 
 - **Windows:** Windows 10 or Windows 11 on x64.
-- **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE (AppImage, DEB, and RPM packages).
+- **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE. New releases ship as AppImage.
 - **macOS:** a current 64-bit macOS release.
 - **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
@@ -97,25 +97,25 @@ Optional licensed workflows are available for people who need the expanded featu
 
 ### An eight-bar chart in playback
 
-![An eight-bar chart in playback — JamLoom](https://hannes-software.com/assets/jamloom/screenshots/two-section-backing-chart-01-a0b6a016ce.webp)
+![An eight-bar chart in playback — JamLoom](https://images.hannes-software.com/assets/jamloom/screenshots/two-section-backing-chart-01-a0b6a016ce.webp)
 
 Two sections share the Modern Pop recipe. The playhead follows the chart, and the bass, drum and guitar levels sit beside the transport.
 
 ### Practice library with transposition
 
-![Practice library with transposition — JamLoom](https://hannes-software.com/assets/jamloom/screenshots/practice-library-01-7b8a4933ac.webp)
+![Practice library with transposition — JamLoom](https://images.hannes-software.com/assets/jamloom/screenshots/practice-library-01-7b8a4933ac.webp)
 
 Choose a starting key and browse a progression by style, harmony or name before loading the editable session.
 
 ### Edit notation and song form
 
-![Edit notation and song form — JamLoom](https://hannes-software.com/assets/jamloom/screenshots/chord-symbol-notation-01-7a1bb5d368.webp)
+![Edit notation and song form — JamLoom](https://images.hannes-software.com/assets/jamloom/screenshots/chord-symbol-notation-01-7a1bb5d368.webp)
 
 The notation editor shows both sections and the changed G/B chord, along with barline, repeat and transpose controls.
 
 ### Guitar tone for one section
 
-![Guitar tone for one section — JamLoom](https://hannes-software.com/assets/jamloom/screenshots/section-guitar-effects-01-a5e05b003d.webp)
+![Guitar tone for one section — JamLoom](https://images.hannes-software.com/assets/jamloom/screenshots/section-guitar-effects-01-a5e05b003d.webp)
 
 The Effects panel shows the section selector, guitar preset and individual effect controls during playback.
 
