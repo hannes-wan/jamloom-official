@@ -59,6 +59,8 @@ JamLoom Community Edition includes MIDI and WAV export. A licensed edition is re
 
 [D Minor Rhythm Handoff](https://raw.githubusercontent.com/hannes-wan/jamloom-official/main/docs/d-minor-rhythm-handoff.zip) includes an editable MIDI file, a chord chart you can paste into JamLoom Community, and a short practice guide.
 
+If the direct download stalls, download the [JamLoom guide archive](https://codeload.github.com/hannes-wan/jamloom-official/zip/713285fb820b8d9e9b735406fca8fdcead708a6d). Unzip it and open `docs/d-minor-rhythm-handoff.zip` inside.
+
 | Bar | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Chord | Dm | B♭ | F | C | Dm | B♭ | Gm | A7 |
