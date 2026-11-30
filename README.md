@@ -1,17 +1,17 @@
 # JamLoom
 
 [![Community Edition: Free](https://img.shields.io/badge/Community_Edition-Free-16a34a?style=for-the-badge)](https://hannes-software.com/jamloom/download/)
-[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/jamloom/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/jamloom/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/jamloom/)
+[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/jamloom/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/jamloom/download/) [![macOS](https://img.shields.io/badge/macOS-Desktop-64748b?style=flat-square&logo=apple)](https://hannes-software.com/jamloom/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/jamloom/)
 
-> Turn a chord progression into a band you can practice with.
+> Make a backing band follow your chord chart.
 
-Free Community Edition: editable chord charts, bass and drum accompaniment, guitar backing tracks, practice loops, and MIDI or WAV export.
+Free Community Edition guitar backing tracks and chord-chart creator for Windows, macOS, and Linux — instant bass and drum accompaniment, loops, and WAV or MIDI export.
 
 Build an editable song from a chord progression on Windows, macOS, or Linux. Hear bass, drums, and guitar follow the changes, mute parts to leave space for your instrument, loop tricky sections, and export MIDI, WAV, or printable charts.
 
 **JamLoom Community Edition is free to download and use.** Full 648-session transposable practice library, chord chart editing, bass/drums/guitar playback, section looping, and MIDI, WAV, and PDF export free forever.
 
-[Download Community Edition](https://hannes-software.com/jamloom/download/) · [Product guide](https://hannes-software.com/jamloom/) · [Help](https://hannes-software.com/jamloom/help/) · [Report a bug](https://github.com/hannes-wan/jamloom-official/issues/new?template=bug_report.yml)
+[Download Community Edition](https://hannes-software.com/jamloom/download/) · [Watch demo](https://hannes-software.com/watch/jamloom/) · [Product guide](https://hannes-software.com/jamloom/) · [Help](https://hannes-software.com/jamloom/help/) · [Report a bug](https://github.com/hannes-wan/jamloom-official/issues/new?template=bug_report.yml)
 
 ## Download JamLoom 0.1.5
 
@@ -28,6 +28,7 @@ Checksums, installation notes, and the complete platform matrix live on the [off
 
 - **Windows:** Windows 10 or Windows 11 on x64.
 - **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE (AppImage, DEB, and RPM packages).
+- **macOS:** a current 64-bit macOS release.
 - **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
 ## Why JamLoom exists
