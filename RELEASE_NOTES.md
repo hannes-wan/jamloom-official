@@ -1,8 +1,9 @@
 **JamLoom Community Edition is free to download and use.**
 
-JamLoom ships with Practice Rack for guitar and Thump Forge for bass accompaniment.
+JamLoom improves X11 compatibility and reduces the Linux AppImage download size.
 
-- Open the bundled Practice Rack and Thump Forge editors from the guitar and bass strips while the chord chart is playing.
-- Reopen a saved project with the effects shipped in the installer and use the same backing arrangement for MIDI and WAV exports.
+- The AppImage includes the keyboard runtime it needs to launch on X11 without a separately installed X11 keyboard library.
+- The AppImage uses lossless Zstandard compression.
+- Play a chord chart with local bass and drum accompaniment, then export the arrangement as MIDI or WAV.
 
 For features and platform downloads, see the official [JamLoom product page](https://hannes-software.com/jamloom/).

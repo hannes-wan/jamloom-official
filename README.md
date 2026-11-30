@@ -13,13 +13,13 @@ Build an editable song from a chord progression on Windows, macOS, or Linux. Hea
 
 [Download Community Edition](https://hannes-software.com/jamloom/download/) · [Watch demo](https://hannes-software.com/watch/jamloom/) · [Product guide](https://hannes-software.com/jamloom/) · [Help](https://hannes-software.com/jamloom/help/) · [Report a bug](https://github.com/hannes-wan/jamloom-official/issues/new?template=bug_report.yml)
 
-## Download JamLoom 0.1.6
+## Download JamLoom 0.1.7
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [jamloom-0.1.6-linux-x64.AppImage](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.6/jamloom-0.1.6-linux-x64.AppImage) | Portable Linux desktop package |
-| macOS universal | [jamloom-0.1.6-macos-universal.dmg](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.6/jamloom-0.1.6-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [jamloom-0.1.6-windows-x64-setup.exe](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.6/jamloom-0.1.6-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [jamloom-0.1.7-linux-x64.AppImage](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.7/jamloom-0.1.7-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [jamloom-0.1.7-macos-universal.dmg](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.7/jamloom-0.1.7-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [jamloom-0.1.7-windows-x64-setup.exe](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.7/jamloom-0.1.7-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/jamloom/download/).
 
