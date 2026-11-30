@@ -13,14 +13,13 @@ Build an editable song from a chord progression on Windows, macOS, or Linux. Hea
 
 [Download Community Edition](https://hannes-software.com/jamloom/download/) · [Watch demo](https://hannes-software.com/watch/jamloom/) · [Product guide](https://hannes-software.com/jamloom/) · [Help](https://hannes-software.com/jamloom/help/) · [Report a bug](https://github.com/hannes-wan/jamloom-official/issues/new?template=bug_report.yml)
 
-## Download JamLoom 0.1.5
+## Download JamLoom 0.1.6
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [jamloom-0.1.5-linux-x64.AppImage](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.5/jamloom-0.1.5-linux-x64.AppImage) | Portable Linux desktop package |
-| Linux x64 (DEB) | [jamloom-0.1.5-linux-x64.deb](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.5/jamloom-0.1.5-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
-| Linux x64 (RPM) | [jamloom-0.1.5-linux-x64.rpm](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.5/jamloom-0.1.5-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
-| Windows x64 | [jamloom-0.1.5-windows-x64-setup.exe](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.5/jamloom-0.1.5-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [jamloom-0.1.6-linux-x64.AppImage](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.6/jamloom-0.1.6-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [jamloom-0.1.6-macos-universal.dmg](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.6/jamloom-0.1.6-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [jamloom-0.1.6-windows-x64-setup.exe](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.6/jamloom-0.1.6-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/jamloom/download/).
 
@@ -98,25 +97,25 @@ Optional licensed workflows are available for people who need the expanded featu
 
 ### An eight-bar chart in playback
 
-![An eight-bar chart in playback — JamLoom](https://hannes-software.com/assets/jamloom/screenshots/two-section-backing-chart-01-9ce08a5879.webp)
+![An eight-bar chart in playback — JamLoom](https://hannes-software.com/assets/jamloom/screenshots/two-section-backing-chart-01-a0b6a016ce.webp)
 
 Two sections share the Modern Pop recipe. The playhead follows the chart, and the bass, drum and guitar levels sit beside the transport.
 
 ### Practice library with transposition
 
-![Practice library with transposition — JamLoom](https://hannes-software.com/assets/jamloom/screenshots/practice-library-01-87b55ae6a1.webp)
+![Practice library with transposition — JamLoom](https://hannes-software.com/assets/jamloom/screenshots/practice-library-01-7b8a4933ac.webp)
 
 Choose a starting key and browse a progression by style, harmony or name before loading the editable session.
 
 ### Edit notation and song form
 
-![Edit notation and song form — JamLoom](https://hannes-software.com/assets/jamloom/screenshots/chord-symbol-notation-01-f01547a1e2.webp)
+![Edit notation and song form — JamLoom](https://hannes-software.com/assets/jamloom/screenshots/chord-symbol-notation-01-7a1bb5d368.webp)
 
 The notation editor shows both sections and the changed G/B chord, along with barline, repeat and transpose controls.
 
 ### Guitar tone for one section
 
-![Guitar tone for one section — JamLoom](https://hannes-software.com/assets/jamloom/screenshots/section-guitar-effects-01-c0d50faaf1.webp)
+![Guitar tone for one section — JamLoom](https://hannes-software.com/assets/jamloom/screenshots/section-guitar-effects-01-a5e05b003d.webp)
 
 The Effects panel shows the section selector, guitar preset and individual effect controls during playback.
 

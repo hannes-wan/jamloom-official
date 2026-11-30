@@ -1,7 +1,8 @@
 **JamLoom Community Edition is free to download and use.**
 
-JamLoom 0.1.5 refines the live band backing-track arranger with unified mix-core studio mixing, smoother SplitPane console proportions, and multi-instrument accompaniment.
+JamLoom ships with Practice Rack for guitar and Thump Forge for bass accompaniment.
 
-- Upgrades arranger instrument buses and stereo monitoring through shared mix-core studio DSP across drums, bass, piano, guitar, MIDI/WAV export, and VST3/AU hosts.
-- Refines draggable SplitPane chord chart, mixer strip, and transport layout ergonomics on frame 1.
-- Synchronizes native desktop installers and Store packaging on version 0.1.5.
+- Open the bundled Practice Rack and Thump Forge editors from the guitar and bass strips while the chord chart is playing.
+- Reopen a saved project with the effects shipped in the installer and use the same backing arrangement for MIDI and WAV exports.
+
+For features and platform downloads, see the official [JamLoom product page](https://hannes-software.com/jamloom/).
