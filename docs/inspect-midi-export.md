@@ -54,3 +54,15 @@ Mido counts channels from zero, so the script adds one for the usual DAW display
 3. Keep the guitar tracks separate if you want to edit individual strings. Place the loop end at the MIDI section-end marker. This four-bar MIDI spans about 8.571 seconds at its encoded tempo. The public backing mix and isolated drum MP3s run about 31.571 and 23.571 seconds respectively, so their file ends give different loop lengths.
 
 JamLoom Community Edition includes MIDI and WAV export. A licensed edition is required to save and reopen portable JamLoom project files. This example only reads the exported `.mid` file.
+
+## Play the second half of an eight-bar arrangement
+
+[D Minor Rhythm Handoff](https://raw.githubusercontent.com/hannes-wan/jamloom-official/main/docs/d-minor-rhythm-handoff.zip) includes an editable MIDI file, a chord chart you can paste into JamLoom Community, and a short practice guide.
+
+| Bar | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Chord | Dm | B♭ | F | C | Dm | B♭ | Gm | A7 |
+
+Set the DAW to use the file tempo, **96 BPM in 4/4**, and loop bars 1 through 8. Listen to the strumming in the first four bars. When the guitar switches to arpeggios in bar 5, add your own strums on beats 2 and 4. Try letting the A7 in bar 8 ring until it resolves to D minor. You can mute individual guitar strings, bass or drums. We imported the final MIDI into Ardour 9 and verified all eight instrument tracks.
+
+To rebuild the backing in JamLoom Community, paste the text from `chord-chart.txt` into **Practice Library → Import**, preview the chart at 96 BPM and select **Load & practice**. The chart supplies the harmony. Use the accompanying README for the section-specific guitar, bass and drum settings. The three exercise files are shared under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
