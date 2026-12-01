@@ -57,7 +57,7 @@ JamLoom Community Edition includes MIDI and WAV export. A licensed edition is re
 
 ## Play the second half of an eight-bar arrangement
 
-[D Minor Rhythm Handoff](https://raw.githubusercontent.com/hannes-wan/jamloom-official/main/docs/d-minor-rhythm-handoff.zip) includes an editable MIDI file, a chord chart you can paste into JamLoom Community, and a short practice guide.
+[D Minor Rhythm Handoff](https://hannes-software.com/assets/jamloom/exercises/d-minor-rhythm-handoff.zip) includes an editable MIDI file, a chord chart you can paste into JamLoom Community, and a short practice guide. Watch the [20-second play-along](https://video.hannes-software.com/lessons/jamloom/d-minor-rhythm-handoff-06098127087a.mp4) and add a strum on beats 2 and 4 when bar 5 starts.
 
 If the direct download stalls, download the [JamLoom guide archive](https://codeload.github.com/hannes-wan/jamloom-official/zip/713285fb820b8d9e9b735406fca8fdcead708a6d). Unzip it and open `docs/d-minor-rhythm-handoff.zip` inside.
 
