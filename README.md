@@ -134,7 +134,7 @@ Use **Notation** to inspect barlines, repeats, section labels, and song structur
 
 <sub><strong>Chord Symbol Notation view</strong> — inspect measure counts, barlines, repeats, slash chords, and section labels before rehearsing or exporting a printable PDF chart.</sub>
 
-![JamLoom section instrument rack pairing Guitar Weave with Practice Rack guitar effects.](https://images.hannes-software.com/assets/jamloom/screenshots/section-guitar-effects-01-f260a6f119.webp)
+![JamLoom section instrument rack pairing Guitar Weave with Practice Rack guitar effects.](https://images.hannes-software.com/assets/jamloom/screenshots/section-guitar-effects-01-8aef70d8e7.webp)
 
 <sub><strong>Integrated instrument panels</strong> — open <strong>Guitar Weave</strong> alongside <strong>Practice Rack</strong> right inside JamLoom to compare verse and chorus guitar tones while the backing chart loops live.</sub>
 
@@ -206,13 +206,13 @@ When an arrangement is ready for bandmates, lessons, or your DAW, **Professional
 
 <div id="downloads"></div>
 
-## Download JamLoom 0.1.16
+## Download JamLoom 0.1.18
 
 JamLoom Community Edition is free to download and use.
 
-- **Linux x64 (AppImage)** [jamloom-0.1.16-linux-x64.AppImage](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.16/jamloom-0.1.16-linux-x64.AppImage) · 102.0 MiB
-- **macOS universal** [jamloom-0.1.16-macos-universal.dmg](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.16/jamloom-0.1.16-macos-universal.dmg) · 177.2 MiB
-- **Windows x64** [jamloom-0.1.16-windows-x64-setup.exe](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.16/jamloom-0.1.16-windows-x64-setup.exe) · 126.6 MiB
+- **Linux x64 (AppImage)** [jamloom-0.1.18-linux-x64.AppImage](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.18/jamloom-0.1.18-linux-x64.AppImage) · 68.0 MiB
+- **macOS universal** [jamloom-0.1.18-macos-universal.dmg](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.18/jamloom-0.1.18-macos-universal.dmg) · 109.3 MiB
+- **Windows x64** [jamloom-0.1.18-windows-x64-setup.exe](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.18/jamloom-0.1.18-windows-x64-setup.exe) · 92.9 MiB
 
 [SHA-256 checksums](SHA256SUMS) · [Installation help](https://hannes-software.com/jamloom/download/)
 
