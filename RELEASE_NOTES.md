@@ -1,8 +1,8 @@
 **JamLoom Community Edition is free to download and use.**
 
-JamLoom 0.1.19: Leaner band engine, Olympic White hosted guitar & chart rendering reliability.
+JamLoom 0.1.20: Lower live band CPU, click-free seeks & backing track stability.
 
-- Streamlined the backing tracks engine by removing legacy analysis dependencies, unifying chord chart harmony analysis, and preserving MIDI/WAV export and chart rendering reliability.
-- Added 8-direction edge and corner window resizing to floating Weave plugin editors, set Olympic White as the default hosted guitar finish, and refined song sections playback ergonomics.
+- Reduced live band accompaniment CPU up to 8x across chord chart song sections (keys, bass, and drums) with 5 ms cubic-Hermite anti-click smoothing across seeks, practice tempo changes, and sound switches.
+- Hardened private companion plugin resolution, Win32 double-buffered UI presentation, and macOS floating window responsiveness across interactive backing tracks and MIDI/WAV export sessions.
 
 For features and platform downloads, see the official [JamLoom product page](https://hannes-software.com/jamloom/).
