@@ -7,19 +7,19 @@
 
 Free Community Edition backing track creator and chord progression player for Windows, macOS, and Linux. Enter chords, mute any band part, and play 54 tracks offline.
 
-Write the chords and hear keys, electric guitar, bass and drums play them. Turn down the part you want to play and loop the chorus.
+Loop the chorus, mute the guitar and play its part. The free desktop edition includes 20 backing tracks in their original keys. Transposing and exporting require Professional or Team.
 
-**JamLoom Community Edition is free to download and use.** Preview all 648 backings. Play 54 free tracks in their original keys and use 12 free presets per instrument.
+**JamLoom Community Edition is free to download and use.** Preview all 648 tracks. Load 20 in their original keys and use 12 presets per instrument for free.
 
 [Download Community Edition](https://hannes-software.com/jamloom/download/) · [Watch demo](https://hannes-software.com/watch/jamloom/) · [Product guide](https://hannes-software.com/jamloom/) · [Help](https://hannes-software.com/jamloom/help/) · [Report a bug](https://github.com/hannes-wan/jamloom-official/issues/new?template=bug_report.yml)
 
-## Download JamLoom 0.1.20
+## Download JamLoom 0.1.22
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [jamloom-0.1.20-linux-x64.AppImage](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.20/jamloom-0.1.20-linux-x64.AppImage) | Portable Linux desktop package |
-| macOS universal | [jamloom-0.1.20-macos-universal.dmg](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.20/jamloom-0.1.20-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [jamloom-0.1.20-windows-x64-setup.exe](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.20/jamloom-0.1.20-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [jamloom-0.1.22-linux-x64.AppImage](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.22/jamloom-0.1.22-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [jamloom-0.1.22-macos-universal.dmg](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.22/jamloom-0.1.22-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [jamloom-0.1.22-windows-x64-setup.exe](https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.22/jamloom-0.1.22-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/jamloom/download/).
 
@@ -42,15 +42,15 @@ Enter the chords in the order you play them. Hear a band follow the chart, with 
 
 ### Start from a transposable progression
 
-Browse 648 practice sessions across 54 band recipes. Pick a tonic and load the editable chart.
+Preview 648 tracks across 54 styles. Load a free chart in its original key, or choose a different key with Professional or Team.
 
 ### Edit harmony and song form
 
 Change chord symbols and slash bass notes by bar. Build sections, choose what plays, and open Notation for barlines, repeats and transposition.
 
-### Make room for your instrument
+### Can you come back in on beat one?
 
-Loop a section, then open one instrument and compare verse and chorus presets over the same chords.
+Give the guitar two bars, then take the next two. Keep your ear on the bass as the guitar drops out. The player comes back in time for you to check where you landed.
 
 ### Take the arrangement with you
 
@@ -58,7 +58,7 @@ Use a WAV mix for playback, MIDI for editable events in a DAW, or a PDF chart fo
 
 ### Try a groove on your chords
 
-- Choose a free track from any style. Play along in its original key, then loop the verse or chorus to hear exactly where the chords change.
+- Pick one of the 20 free tracks. Loop a verse or chorus in the original key and listen for each chord change.
 - Loop two bars around a difficult change instead of replaying the entire song.
 
 ### Make room in the arrangement
@@ -87,7 +87,7 @@ Loop the bars around a chord change or section handoff. Leave room to hear the l
 
 ## Community Edition is genuinely useful
 
-- 54 free tracks, one per style
+- 20 free tracks in their original keys
 - 12 presets per instrument
 - Offline playback on Windows, macOS & Linux
 
@@ -95,27 +95,27 @@ Optional licensed workflows are available for people who need the expanded featu
 
 ## See the real desktop workflow
 
-### Two sections at 76 BPM
+### Two sections at 88 BPM
 
-![Two sections at 76 BPM — JamLoom](https://images.hannes-software.com/assets/jamloom/screenshots/two-section-backing-chart-01-ec5d89af4f.webp)
+![Two sections at 88 BPM — JamLoom](https://images.hannes-software.com/assets/jamloom/screenshots/two-section-backing-chart-01-b564bfa925.webp)
 
 The eight bars span sections A and B. The current chord lights up below the four instrument controls.
 
 ### Practice library with transposition
 
-![Practice library with transposition — JamLoom](https://images.hannes-software.com/assets/jamloom/screenshots/practice-library-01-40797b6ad0.webp)
+![Practice library with transposition — JamLoom](https://images.hannes-software.com/assets/jamloom/screenshots/practice-library-01-bf6e76f0f6.webp)
 
 Pick a cover to preview up to 12 seconds, then load the chart in the key you want.
 
 ### Edit chords and repeats
 
-![Edit chords and repeats — JamLoom](https://images.hannes-software.com/assets/jamloom/screenshots/chord-symbol-notation-01-0217274fa4.webp)
+![Edit chords and repeats — JamLoom](https://images.hannes-software.com/assets/jamloom/screenshots/chord-symbol-notation-01-58ea8e0e0c.webp)
 
 Change a chord, insert a barline or set a repeat in the chart editor.
 
 ### Guitar Weave and Practice Rack
 
-![Guitar Weave and Practice Rack — JamLoom](https://images.hannes-software.com/assets/jamloom/screenshots/section-guitar-effects-01-8aef70d8e7.webp)
+![Guitar Weave and Practice Rack — JamLoom](https://images.hannes-software.com/assets/jamloom/screenshots/section-guitar-effects-01-f9ae60710a.webp)
 
 Open Practice Rack inside Guitar Weave. Compare tones while the chart plays.
 
@@ -125,11 +125,11 @@ JamLoom is a desktop workflow. Your working files stay on the machine unless you
 
 ## Documentation
 
-- [An iReal Pro alternative for Windows backing tracks](https://hannes-software.com/jamloom/help/compare-chord-chart-backing-track-apps/)
-- [Loop a guitar practice section with bass and drums](https://hannes-software.com/jamloom/help/loop-a-section-and-mix-the-band/)
-- [Generate and Practice With Your First Backing Track](https://hannes-software.com/jamloom/help/make-a-practice-backing-track/)
+- [Compare JamLoom and iReal Pro on Windows](https://hannes-software.com/jamloom/help/compare-chord-chart-backing-track-apps/)
+- [Trade two bars with the guitar over a backing track](https://hannes-software.com/jamloom/help/loop-a-section-and-mix-the-band/)
+- [Turn four chords into a backing track](https://hannes-software.com/jamloom/help/make-a-practice-backing-track/)
 - [Export a backing arrangement as MIDI, WAV or a chord chart PDF](https://hannes-software.com/jamloom/help/share-a-backing-arrangement/)
-- [Transpose a chord chart for practice in another key](https://hannes-software.com/jamloom/help/transpose-a-chord-chart/)
+- [Transpose a chord chart without losing the bass line](https://hannes-software.com/jamloom/help/transpose-a-chord-chart/)
 - [Inspect a MIDI export before importing it into a DAW](docs/inspect-midi-export.md)
 
 ## Frequently asked questions
@@ -146,7 +146,7 @@ Write the chords and hear keys, electric guitar, bass and drums play them. Turn 
 <details>
 <summary><strong>Can I use JamLoom completely offline?</strong></summary>
 
-Yes. Edit your chords, generate a backing and play it offline. The library is stored on your device. Pro also exports MIDI, WAV and PDF locally.
+Edit chords, generate a backing and play offline. The library stays on your computer. Pro also exports MIDI, WAV and PDF locally. Website licenses require internet access for activation and periodic checks.
 
 </details>
 
@@ -160,21 +160,21 @@ Yes. Loop the section you want to practice. Open Guitar Weave or Bass Weave abov
 <details>
 <summary><strong>Which platforms and installers are available for JamLoom?</strong></summary>
 
-On Windows 10 or later (x64), download the official Windows x64 installer (.exe) directly from the download page or install JamLoom via Microsoft Store. On Linux x64, download the portable AppImage. Every direct package lists its SHA-256 checksum. On macOS, download the universal DMG for Apple silicon and Intel Macs.
+On Windows 10 or later (x64), download the official Windows x64 installer (.exe) directly from the download page or install JamLoom via Microsoft Store. On Linux x64, download the portable AppImage. Every direct package lists its SHA-256 checksum. On macOS, download the universal DMG for Apple silicon and Intel Macs. Android has a separate free edition and optional Pro subscription. Desktop licenses don’t unlock Android Pro.
 
 </details>
 
 <details>
-<summary><strong>Does JamLoom include a built-in practice song library?</strong></summary>
+<summary><strong>I can finish the long line, but I’m late on the next one. Is the backing too fast?</strong></summary>
 
-Yes. The library contains 648 tracks. In Community, play one track from each of the 54 styles in its original key. Pro opens the full library and lets you transpose into all 12 keys.
+Loop both lines together so the breath has to fit. Keep the key fixed and drop the tempo a few BPM. Judge each pass by how comfortably you can start the second line.
 
 </details>
 
 <details>
-<summary><strong>Can I transpose a chart and change tempo without audio artifacts?</strong></summary>
+<summary><strong>What if the singer needs an extra beat in a different place every night?</strong></summary>
 
-Yes. Because JamLoom renders accompaniment natively from your chord chart and bundled instruments rather than time-stretching a pre-recorded MP3, tempo changes stay crisp in every edition and Pro unlocks clean 12-key transposition.
+Sing twice over the same backing and mark where the pauses fall. If they move, rehearse up to the pause with JamLoom. Agree on a nod with the live accompanist for the next entrance.
 
 </details>
 
